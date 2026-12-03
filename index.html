@@ -1,0 +1,1359 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>儿子回家日退休妈妈免费阅读_亲情家庭书单_退休生活阅读指南</title>
+  <meta name="description" content="儿子回家日退休妈妈免费阅读，提供亲情家庭书单、退休生活阅读指南与社区共读书目。包含每日更新书目、深度书评、用户评论与相关资讯，适合退休妈妈和关注家庭关系的读者浏览。">
+  <meta name="keywords" content="亲情家庭书单,退休生活阅读,家庭关系书籍,免费阅读资源,社区共读">
+  <style>
+    :root {
+      --bg: #fbf7f1;
+      --panel: #ffffff;
+      --ink: #2a2722;
+      --ink-soft: #5f5a52;
+      --muted: #8a8278;
+      --line: #e8dfd2;
+      --brand: #8c5a3c;
+      --brand-ink: #5e2f18;
+      --accent: #c98a4b;
+      --accent-soft: #f3e3d2;
+      --teal: #3f6f6b;
+      --radius: 16px;
+      --radius-sm: 10px;
+      --shadow: 0 8px 30px rgba(70, 48, 28, 0.08);
+      --shadow-sm: 0 2px 10px rgba(70, 48, 28, 0.06);
+      --container: 1280px;
+      --sticky-offset: 96px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img { max-width: 100%; display: block; }
+
+    a { color: var(--brand); text-decoration: none; }
+    a:hover { color: var(--brand-ink); text-decoration: underline; }
+
+    h1, h2, h3, h4 {
+      font-family: "Noto Serif SC", "Songti SC", "SimSun", serif;
+      line-height: 1.35;
+      color: var(--ink);
+      margin: 0 0 .6em;
+    }
+
+    h1 { font-size: clamp(1.9rem, 3.6vw, 2.7rem); letter-spacing: .01em; }
+    h2 { font-size: clamp(1.35rem, 2.2vw, 1.75rem); }
+    h3 { font-size: 1.15rem; }
+    h4 { font-size: 1rem; }
+
+    p { margin: 0 0 1em; }
+
+    .container {
+      width: min(100% - 2.5rem, var(--container));
+      margin-inline: auto;
+    }
+
+    /* ---------- 吸顶公告条 ---------- */
+    .announce {
+      background: linear-gradient(90deg, #5e2f18, #8c5a3c 55%, #b07a4c);
+      color: #fff8ef;
+      font-size: .84rem;
+      letter-spacing: .02em;
+    }
+    .announce-inner {
+      display: flex;
+      align-items: center;
+      gap: .8rem;
+      padding: .5rem 0;
+      flex-wrap: wrap;
+    }
+    .announce-label {
+      display: inline-flex;
+      align-items: center;
+      gap: .35rem;
+      background: rgba(255,255,255,.16);
+      border: 1px solid rgba(255,255,255,.28);
+      border-radius: 999px;
+      padding: .12rem .7rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .announce-label::before { content: "●"; color: #ffd9a8; font-size: .6rem; }
+    .announce p { margin: 0; color: #fff8ef; opacity: .95; }
+    .announce a {
+      color: #fff;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      white-space: nowrap;
+    }
+
+    /* ---------- 吸顶页头 ---------- */
+    .header-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .site-header {
+      background: rgba(251, 247, 241, .92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      gap: 1.4rem;
+      min-height: 66px;
+      flex-wrap: wrap;
+      padding-block: .4rem;
+    }
+    .brand { display: flex; align-items: center; gap: .65rem; flex-shrink: 0; }
+    .brand-mark {
+      width: 40px; height: 40px; flex: 0 0 auto;
+      border-radius: 12px;
+      background: radial-gradient(circle at 30% 25%, #e8b57e, #8c5a3c 70%);
+      display: grid; place-items: center;
+      box-shadow: var(--shadow-sm);
+    }
+    .brand-mark svg { width: 24px; height: 24px; }
+    .brand-name {
+      font-family: "Noto Serif SC", serif;
+      font-weight: 700;
+      font-size: 1.08rem;
+      color: var(--brand-ink);
+      letter-spacing: .01em;
+    }
+    .brand-sub {
+      font-size: .68rem;
+      color: var(--muted);
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    .main-nav {
+      display: flex;
+      align-items: center;
+      gap: .15rem;
+      flex-wrap: wrap;
+      margin-left: auto;
+    }
+    .main-nav a {
+      font-size: .88rem;
+      color: var(--ink-soft);
+      padding: .4rem .6rem;
+      border-radius: 8px;
+      white-space: nowrap;
+    }
+    .main-nav a:hover, .main-nav a:focus-visible {
+      background: var(--accent-soft);
+      color: var(--brand-ink);
+      text-decoration: none;
+      outline: none;
+    }
+    .header-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: .4rem;
+      background: var(--brand);
+      color: #fff;
+      border-radius: 999px;
+      padding: .45rem 1rem;
+      font-size: .84rem;
+      font-weight: 600;
+      white-space: nowrap;
+      transition: background .2s;
+    }
+    .header-cta:hover { background: var(--brand-ink); color: #fff; text-decoration: none; }
+    .header-cta svg { width: 15px; height: 15px; }
+
+    /* ---------- 通用板块 ---------- */
+    section { scroll-margin-top: var(--sticky-offset); }
+
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1.3rem;
+      flex-wrap: wrap;
+    }
+    .section-head h2 { margin: 0; }
+    .section-head .lead { color: var(--muted); font-size: .9rem; margin: 0; }
+    .eyebrow {
+      display: inline-block;
+      font-size: .72rem;
+      font-weight: 700;
+      letter-spacing: .18em;
+      color: var(--accent);
+      text-transform: uppercase;
+      margin-bottom: .4rem;
+    }
+
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: .72rem;
+      line-height: 1.5;
+      padding: .08rem .55rem;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--brand-ink);
+      white-space: nowrap;
+    }
+    .tag--teal { background: #e2efed; color: var(--teal); }
+    .tag--ghost { background: transparent; border: 1px solid var(--line); color: var(--muted); }
+
+    /* ---------- 首屏 ---------- */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 3.2rem 0 2.6rem;
+      background:
+        radial-gradient(900px 380px at 85% -10%, #f6e2ca 0%, transparent 60%),
+        radial-gradient(700px 340px at 0% 110%, #e7efe9 0%, transparent 55%),
+        var(--bg);
+      border-bottom: 1px solid var(--line);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: .45rem;
+      font-size: .78rem;
+      font-weight: 600;
+      color: var(--brand-ink);
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: .25rem .8rem;
+      margin-bottom: 1rem;
+      box-shadow: var(--shadow-sm);
+    }
+    .hero-badge svg { width: 14px; height: 14px; }
+    .hero h1 { margin-bottom: .55rem; }
+    .hero .hero-desc {
+      font-size: 1.02rem;
+      color: var(--ink-soft);
+      max-width: 36em;
+      margin-bottom: 1.5rem;
+    }
+    .hero-actions { display: flex; gap: .7rem; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: .45rem;
+      border-radius: 999px;
+      padding: .6rem 1.35rem;
+      font-size: .92rem;
+      font-weight: 600;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: .2s;
+      font-family: inherit;
+    }
+    .btn-primary { background: var(--brand); color: #fff; }
+    .btn-primary:hover { background: var(--brand-ink); color: #fff; text-decoration: none; }
+    .btn-ghost { background: #fff; border-color: var(--line); color: var(--brand-ink); }
+    .btn-ghost:hover { border-color: var(--accent); text-decoration: none; }
+
+    .hero-stats {
+      display: flex;
+      gap: 1.8rem;
+      margin-top: 1.7rem;
+      flex-wrap: wrap;
+    }
+    .hero-stats .num {
+      font-family: "Noto Serif SC", serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--brand-ink);
+      display: block;
+      line-height: 1.2;
+    }
+    .hero-stats .lbl { font-size: .76rem; color: var(--muted); }
+
+    /* 首屏视觉：书页与暖灯 */
+    .hero-visual {
+      position: relative;
+      aspect-ratio: 1 / 1.02;
+      border-radius: 26px;
+      background: linear-gradient(160deg, #fff 0%, #fbf1e3 100%);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      display: grid;
+      place-items: center;
+    }
+    .hero-visual svg { width: 92%; height: auto; }
+    .hero-chip {
+      position: absolute;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: .45rem .75rem;
+      font-size: .74rem;
+      font-weight: 600;
+      color: var(--brand-ink);
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      align-items: center;
+      gap: .4rem;
+    }
+    .hero-chip .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+    .hero-chip--1 { top: 9%; left: 6%; }
+    .hero-chip--2 { bottom: 12%; right: 5%; }
+    .hero-chip--2 .dot { background: var(--teal); }
+
+    /* ---------- 三栏门户布局 ---------- */
+    .portal-layout {
+      display: grid;
+      grid-template-columns: 176px minmax(0, 1fr) 248px;
+      gap: 2rem;
+      align-items: start;
+      padding-block: 2.6rem 3.5rem;
+    }
+
+    /* 左频道索引 */
+    .channel-index {
+      position: sticky;
+      top: calc(var(--sticky-offset) + 8px);
+      font-size: .88rem;
+    }
+    .channel-index h2 {
+      font-size: .78rem;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      font-family: inherit;
+      margin-bottom: .8rem;
+    }
+    .channel-index ul { list-style: none; margin: 0 0 1.6rem; padding: 0; }
+    .channel-index li { margin-bottom: .15rem; }
+    .channel-index a {
+      display: flex;
+      align-items: center;
+      gap: .5rem;
+      padding: .38rem .55rem;
+      border-radius: 8px;
+      color: var(--ink-soft);
+      border-left: 2px solid transparent;
+    }
+    .channel-index a:hover, .channel-index a:focus-visible {
+      background: #fff;
+      color: var(--brand-ink);
+      border-left-color: var(--accent);
+      text-decoration: none;
+      outline: none;
+    }
+    .channel-index .idx {
+      font-size: .68rem;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+      min-width: 1.3em;
+    }
+    .channel-note {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: .9rem;
+      font-size: .8rem;
+      color: var(--ink-soft);
+      line-height: 1.65;
+    }
+    .channel-note strong { color: var(--brand-ink); display: block; margin-bottom: .2rem; }
+
+    /* 主内容 */
+    .main-col { min-width: 0; display: flex; flex-direction: column; gap: 2.8rem; }
+
+    /* 概览 */
+    .overview p { color: var(--ink-soft); }
+    .overview p:last-child { margin-bottom: 0; }
+    .overview strong { color: var(--brand-ink); }
+
+    /* 精选卡片网格 */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: 1.1rem;
+    }
+    .book-card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-sm);
+      transition: transform .18s, box-shadow .18s;
+    }
+    .book-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+    .book-card .cover {
+      position: relative;
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      background: var(--accent-soft);
+    }
+    .book-card .cover img { width: 100%; height: 100%; object-fit: cover; }
+    .book-card .cover .type-badge {
+      position: absolute;
+      top: .55rem;
+      left: .55rem;
+      background: rgba(42, 39, 34, .78);
+      color: #fff;
+      font-size: .68rem;
+      padding: .1rem .55rem;
+      border-radius: 999px;
+      backdrop-filter: blur(2px);
+    }
+    .book-card .body { padding: .8rem .9rem 1rem; display: flex; flex-direction: column; gap: .5rem; flex: 1; }
+    .book-card h3 { font-size: 1rem; margin: 0; }
+    .book-card .blurb { font-size: .82rem; color: var(--ink-soft); margin: 0; line-height: 1.6; flex: 1; }
+    .book-card .tags { display: flex; flex-wrap: wrap; gap: .3rem; }
+    .book-card .meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: .74rem;
+      color: var(--muted);
+      border-top: 1px dashed var(--line);
+      padding-top: .55rem;
+      margin-top: .15rem;
+    }
+    .book-card .meta .heat { color: var(--accent); font-weight: 600; }
+
+    /* 最新更新列表 */
+    .update-list { list-style: none; margin: 0; padding: 0; }
+    .update-list li {
+      display: grid;
+      grid-template-columns: 4.6rem 1fr auto;
+      gap: .9rem;
+      align-items: baseline;
+      padding: .72rem .2rem;
+      border-bottom: 1px solid var(--line);
+      font-size: .9rem;
+    }
+    .update-list li:last-child { border-bottom: none; }
+    .update-list .when { color: var(--muted); font-size: .78rem; font-variant-numeric: tabular-nums; }
+    .update-list .what { color: var(--ink-soft); }
+    .update-list .what strong { color: var(--ink); font-weight: 600; }
+    .update-list .badge {
+      font-size: .68rem;
+      padding: .05rem .5rem;
+      border-radius: 999px;
+      background: #f0e6d8;
+      color: var(--brand-ink);
+      white-space: nowrap;
+    }
+
+    /* 分类入口 */
+    .cat-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+      gap: .7rem;
+    }
+    .cat-item {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: .8rem .9rem;
+      display: flex;
+      flex-direction: column;
+      gap: .2rem;
+      transition: border-color .18s, background .18s;
+    }
+    .cat-item:hover { border-color: var(--accent); background: #fffaf3; text-decoration: none; }
+    .cat-item .name { font-weight: 600; color: var(--brand-ink); font-size: .92rem; }
+    .cat-item .count { font-size: .74rem; color: var(--muted); }
+
+    /* 深度解析 */
+    .deep-dive { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 1.6rem 1.8rem; box-shadow: var(--shadow-sm); }
+    .deep-dive h3 { margin-top: 1.6rem; color: var(--brand-ink); }
+    .deep-dive h3:first-of-type { margin-top: 0; }
+    .deep-dive p { color: var(--ink-soft); font-size: .95rem; }
+    .deep-dive ul { color: var(--ink-soft); font-size: .93rem; padding-left: 1.2rem; }
+    .deep-dive li { margin-bottom: .4rem; }
+
+    /* 体验指南步骤 */
+    .steps { display: flex; flex-direction: column; gap: .9rem; counter-reset: step; }
+    .step {
+      display: grid;
+      grid-template-columns: 2.4rem 1fr;
+      gap: .9rem;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: 1rem 1.1rem;
+    }
+    .step::before {
+      counter-increment: step;
+      content: counter(step);
+      font-family: "Noto Serif SC", serif;
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1;
+      padding-top: .1rem;
+    }
+    .step h4 { margin: 0 0 .2rem; font-size: .98rem; }
+    .step p { margin: 0; font-size: .87rem; color: var(--ink-soft); }
+
+    /* FAQ */
+    .faq details {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: .85rem 1.1rem;
+      margin-bottom: .6rem;
+    }
+    .faq summary {
+      cursor: pointer;
+      font-weight: 600;
+      font-size: .95rem;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      outline: none;
+    }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::after {
+      content: "+";
+      font-size: 1.15rem;
+      color: var(--accent);
+      transition: transform .2s;
+      flex-shrink: 0;
+    }
+    .faq details[open] summary::after { content: "−"; }
+    .faq details p { margin: .7rem 0 .1rem; font-size: .87rem; color: var(--ink-soft); }
+
+    /* 评论 */
+    .comment-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: .9rem;
+    }
+    .comment {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: .9rem 1rem;
+      font-size: .86rem;
+      display: flex;
+      flex-direction: column;
+      gap: .4rem;
+    }
+    .comment .who { display: flex; align-items: center; gap: .45rem; }
+    .avatar {
+      width: 26px; height: 26px;
+      border-radius: 50%;
+      background: var(--accent-soft);
+      color: var(--brand-ink);
+      font-size: .7rem;
+      font-weight: 700;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .comment .nick { font-weight: 600; color: var(--brand-ink); font-size: .82rem; }
+    .comment .text { color: var(--ink-soft); margin: 0; }
+    .comment .ref { font-size: .74rem; color: var(--muted); }
+    .comment .ref b { color: var(--accent); font-weight: 600; }
+
+    /* 资讯 */
+    .news-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: .7rem; }
+    .news-item {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: .85rem 1rem;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: .3rem 1rem;
+    }
+    .news-item h4 { margin: 0; font-size: .95rem; }
+    .news-item .date { font-size: .75rem; color: var(--muted); white-space: nowrap; }
+    .news-item p { grid-column: 1 / -1; margin: 0; font-size: .84rem; color: var(--ink-soft); }
+
+    /* 相关推荐标签索引 */
+    .reco-cloud { display: flex; flex-wrap: wrap; gap: .5rem; }
+    .reco-cloud a {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: .32rem .8rem;
+      font-size: .82rem;
+      color: var(--brand-ink);
+    }
+    .reco-cloud a:hover { background: var(--accent-soft); border-color: var(--accent); text-decoration: none; }
+
+    /* 右辅助栏 */
+    .aside-col { position: sticky; top: calc(var(--sticky-offset) + 8px); display: flex; flex-direction: column; gap: 1.2rem; }
+    .aside-panel {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 1rem 1.05rem;
+      box-shadow: var(--shadow-sm);
+    }
+    .aside-panel h2 {
+      font-size: .8rem;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      font-family: inherit;
+      margin: 0 0 .8rem;
+      font-weight: 700;
+    }
+    .rank-list { list-style: none; margin: 0; padding: 0; counter-reset: rank; }
+    .rank-list li {
+      counter-increment: rank;
+      display: grid;
+      grid-template-columns: 1.4rem 1fr auto;
+      gap: .5rem;
+      align-items: baseline;
+      padding: .45rem 0;
+      border-bottom: 1px dashed var(--line);
+      font-size: .84rem;
+    }
+    .rank-list li:last-child { border-bottom: none; }
+    .rank-list li::before {
+      content: counter(rank);
+      font-family: "Noto Serif SC", serif;
+      font-weight: 700;
+      color: var(--accent);
+      font-size: .95rem;
+      line-height: 1;
+    }
+    .rank-list .title { color: var(--ink-soft); }
+    .rank-list .title b { color: var(--ink); font-weight: 600; display: block; font-size: .86rem; }
+    .rank-list .heat { font-size: .72rem; color: var(--muted); white-space: nowrap; }
+
+    .aside-timeline { list-style: none; margin: 0; padding: 0; }
+    .aside-timeline li {
+      position: relative;
+      padding: 0 0 .9rem 1.1rem;
+      font-size: .82rem;
+      color: var(--ink-soft);
+      border-left: 2px solid var(--line);
+      margin-left: .3rem;
+    }
+    .aside-timeline li:last-child { padding-bottom: 0; }
+    .aside-timeline li::before {
+      content: "";
+      position: absolute;
+      left: -5px; top: .35rem;
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+    .aside-timeline .t-date { display: block; font-size: .72rem; color: var(--muted); }
+    .aside-timeline .t-title { color: var(--ink); font-weight: 600; }
+
+    .trust-note { font-size: .8rem; color: var(--ink-soft); line-height: 1.65; }
+    .trust-note strong { color: var(--brand-ink); }
+
+    /* ---------- 页尾 ---------- */
+    .site-footer {
+      background: #2f2a24;
+      color: #d8cfc2;
+      padding: 3rem 0 1.6rem;
+      font-size: .86rem;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr repeat(3, 1fr);
+      gap: 2rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid rgba(255,255,255,.12);
+    }
+    .footer-brand .brand-name { color: #f3e3d2; }
+    .footer-brand p { color: #b4a99a; font-size: .84rem; max-width: 26em; }
+    .footer-col h3 {
+      font-size: .8rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: #f3e3d2;
+      font-family: inherit;
+      margin-bottom: .8rem;
+    }
+    .footer-col ul { list-style: none; margin: 0; padding: 0; }
+    .footer-col li { margin-bottom: .4rem; }
+    .footer-col a { color: #c3b8a9; }
+    .footer-col a:hover { color: #fff; }
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+      padding-top: 1.2rem;
+      font-size: .78rem;
+      color: #a39788;
+    }
+
+    /* ---------- 响应式 ---------- */
+    @media (max-width: 1080px) {
+      .portal-layout {
+        grid-template-columns: 160px minmax(0, 1fr);
+        gap: 1.6rem;
+      }
+      .aside-col { display: none; }
+      .hero-grid { grid-template-columns: 1fr; gap: 1.8rem; }
+      .hero-visual { max-width: 440px; }
+    }
+    @media (max-width: 860px) {
+      .portal-layout { grid-template-columns: 1fr; }
+      .channel-index {
+        position: static;
+        display: flex;
+        flex-wrap: wrap;
+        gap: .4rem;
+        align-items: center;
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        padding: .7rem .9rem;
+      }
+      .channel-index h2 { width: 100%; margin-bottom: .2rem; }
+      .channel-index ul { display: flex; flex-wrap: wrap; gap: .3rem; margin: 0; }
+      .channel-index a { border-left: none; border: 1px solid var(--line); padding: .25rem .65rem; font-size: .8rem; }
+      .channel-note { display: none; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 740px) {
+      :root { --sticky-offset: 120px; }
+      .container { width: min(100% - 1.6rem, var(--container)); }
+      .header-inner { min-height: 56px; gap: .6rem; }
+      .main-nav { order: 3; width: 100%; overflow-x: auto; margin-left: 0; padding-bottom: .3rem; }
+      .header-cta { margin-left: auto; }
+      .hero { padding: 2rem 0 1.8rem; }
+      .hero-stats { gap: 1.2rem; }
+      .card-grid { grid-template-columns: 1fr 1fr; gap: .7rem; }
+      .book-card .body { padding: .6rem .7rem .8rem; }
+      .book-card h3 { font-size: .9rem; }
+      .book-card .blurb { font-size: .76rem; }
+      .comment-grid { grid-template-columns: 1fr; }
+      .update-list li { grid-template-columns: 3.9rem 1fr; }
+      .update-list .badge { grid-column: 2; justify-self: start; }
+      .footer-grid { grid-template-columns: 1fr; gap: 1.4rem; }
+      .deep-dive { padding: 1.1rem 1.1rem; }
+      .news-item { grid-template-columns: 1fr; }
+      .news-item .date { justify-self: start; }
+    }
+    @media (max-width: 420px) {
+      .card-grid { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { transition: none !important; }
+    }
+  </style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+  <!-- 吸顶公告条 -->
+  <div class="announce" role="region" aria-label="站点公告">
+    <div class="container announce-inner">
+      <span class="announce-label">本周更新</span>
+      <p>新增 18 本亲情家庭书单 · 《妈妈的厨房》续章上线 · 11 月 25 日共读会报名开放，<a href="#latest">查看更新</a></p>
+    </div>
+  </div>
+
+  <!-- 吸顶页头 -->
+  <div class="header-wrap">
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff8ef" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 5.5C10.2 3.9 7.6 3.5 5 4.2v14.3c2.6-.7 5.2-.3 7 1.3 1.8-1.6 4.4-2 7-1.3V4.2c-2.6-.7-5.2-.3-7 1.3Z"/>
+              <path d="M12 5.5v14.3"/>
+            </svg>
+          </span>
+          <span>
+            <span class="brand-name">儿子回家日退休妈妈免费阅读</span>
+            <span class="brand-sub">Family Reading · 亲情书单</span>
+          </span>
+        </div>
+        <nav class="main-nav" aria-label="主导航">
+          <a href="#overview">主题概览</a>
+          <a href="#featured">精选书目</a>
+          <a href="#latest">最新更新</a>
+          <a href="#categories">分类入口</a>
+          <a href="#deep-dive">深度解析</a>
+          <a href="#guide">阅读指南</a>
+          <a href="#comments">读者评论</a>
+          <a href="#news">相关资讯</a>
+        </nav>
+        <a class="header-cta" href="#featured">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5h7a2 2 0 0 1 2 2V20a2 2 0 0 0-2-2H4Z"/><path d="M20 5.5h-7a2 2 0 0 0-2 2V20a2 2 0 0 1 2-2h7Z"/></svg>
+          开始阅读
+        </a>
+      </div>
+    </header>
+  </div>
+
+  <!-- 首屏 -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.4 5.2 5.6.7-4.1 3.9 1 5.6L12 15.8 7.1 18.4l1-5.6L4 8.9l5.6-.7Z"/></svg>
+          2026 家庭共读季 · 第 47 期
+        </span>
+        <h1>儿子回家日退休妈妈免费阅读</h1>
+        <p class="hero-desc">为退休妈妈与成年子女准备的家庭主题阅读库：收录亲情小说、生活随笔、代际沟通读本与厨房记忆散文，每本均附内容看点与适读提示，帮助你在儿子回家那天，找到共同话题。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#featured">浏览精选书目</a>
+          <a class="btn btn-ghost" href="#guide">第一次读什么</a>
+        </div>
+        <div class="hero-stats">
+          <div><span class="num">312</span><span class="lbl">收录书目</span></div>
+          <div><span class="num">18</span><span class="lbl">本周新增</span></div>
+          <div><span class="num">9,600+</span><span class="lbl">共读读者</span></div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <svg viewBox="0 0 380 380" role="img" aria-label="暖灯下摊开的书与茶杯插画">
+          <defs>
+            <linearGradient id="lampGlow" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#f8d9ae"/>
+              <stop offset="100%" stop-color="#f8d9ae" stop-opacity="0"/>
+            </linearGradient>
+            <linearGradient id="bookPage" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#fffdf8"/>
+              <stop offset="100%" stop-color="#f6ebda"/>
+            </linearGradient>
+          </defs>
+          <circle cx="190" cy="120" r="120" fill="url(#lampGlow)"/>
+          <path d="M190 44v34" stroke="#b07a4c" stroke-width="3" stroke-linecap="round"/>
+          <path d="M156 78h68l-10 26h-48Z" fill="#c98a4b"/>
+          <ellipse cx="190" cy="104" rx="14" ry="5" fill="#e8b57e" opacity=".6"/>
+          <!-- 书 -->
+          <g transform="translate(60 178)">
+            <path d="M0 8c40-16 86-16 130 0v118c-44-16-90-16-130 0Z" fill="url(#bookPage)" stroke="#d8c3a5" stroke-width="2.4"/>
+            <path d="M130 8c36-14 78-14 112 0v118c-34-14-76-14-112 0Z" fill="url(#bookPage)" stroke="#d8c3a5" stroke-width="2.4" transform="translate(0 0)"/>
+            <path d="M130 8v118" stroke="#d8c3a5" stroke-width="2.4"/>
+            <path d="M18 36h92M18 58h92M18 80h70" stroke="#e2d3bd" stroke-width="3" stroke-linecap="round"/>
+            <path d="M152 38h78M152 60h78M152 82h58" stroke="#e2d3bd" stroke-width="3" stroke-linecap="round"/>
+          </g>
+          <!-- 茶杯 -->
+          <g transform="translate(282 218)">
+            <ellipse cx="0" cy="34" rx="44" ry="10" fill="#e6d8c5" opacity=".7"/>
+            <path d="M-30 2h60v22a30 30 0 0 1-60 0Z" fill="#fffdf8" stroke="#c9b79e" stroke-width="2.4"/>
+            <path d="M30 8c12 0 14 18-2 20" fill="none" stroke="#c9b79e" stroke-width="2.4"/>
+            <path d="M-12 -6c4-8 14-8 18 0M4 -6c4-8 14-8 18 0" stroke="#e0c9aa" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+          </g>
+          <circle cx="84" cy="150" r="4" fill="#c98a4b" opacity=".55"/>
+          <circle cx="320" cy="140" r="3" fill="#3f6f6b" opacity=".5"/>
+        </svg>
+        <span class="hero-chip hero-chip--1"><span class="dot"></span>今日共读 26 人</span>
+        <span class="hero-chip hero-chip--2"><span class="dot"></span>新增 7 本适读</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 三栏门户布局 -->
+  <div class="container portal-layout">
+
+    <!-- 左频道索引 -->
+    <aside class="channel-index" aria-label="频道索引">
+      <h2>频道索引</h2>
+      <ul>
+        <li><a href="#overview"><span class="idx">01</span>主题概览</a></li>
+        <li><a href="#featured"><span class="idx">02</span>精选书目</a></li>
+        <li><a href="#latest"><span class="idx">03</span>最新更新</a></li>
+        <li><a href="#categories"><span class="idx">04</span>分类入口</a></li>
+        <li><a href="#deep-dive"><span class="idx">05</span>深度解析</a></li>
+        <li><a href="#guide"><span class="idx">06</span>阅读指南</a></li>
+        <li><a href="#faq"><span class="idx">07</span>常见问答</a></li>
+        <li><a href="#comments"><span class="idx">08</span>读者评论</a></li>
+        <li><a href="#news"><span class="idx">09</span>相关资讯</a></li>
+        <li><a href="#reco"><span class="idx">10</span>相关推荐</a></li>
+      </ul>
+      <div class="channel-note">
+        <strong>今日一句</strong>
+        “儿子回家那天，先别问他工作，聊聊书里那碗汤。”
+      </div>
+    </aside>
+
+    <!-- 主内容 -->
+    <main class="main-col">
+
+      <!-- 01 主题概览 -->
+      <section id="overview" class="overview">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Section 01</span>
+            <h2>亲情家庭阅读主题概览</h2>
+          </div>
+        </div>
+        <p>“儿子回家日退休妈妈免费阅读”指向的是一类具体而温暖的内容：以成年子女回家探望父母为叙事背景，写厨房、写旧物、写代际之间说不出口的关心。这类作品通常不追求强情节，而是通过一顿饭、一次整理旧照片、一段并肩散步，把家庭关系中的细节摊开。阅读它的价值在于——读者能在文字里找到自己家的影子，也能借书中的对话，把平时难开口的话先演练一遍。</p>
+        <p>当前值得关注的方向有四个：<strong>厨房记忆散文</strong>（以食物为线索写母亲的一生）、<strong>代际沟通读本</strong>（夹带具体对话范例，读起来像旁听别人家聊天）、<strong>成年子女返乡小说</strong>（聚焦离家十年后重新住进老房子的不适与和解）、<strong>退休生活随笔</strong>（写退休妈妈如何重新安排一天的时间，从买菜到学画）。这四类作品在社区里被讨论得最多，也最适合在儿子回家前后共读。</p>
+        <p>如果你第一次接触这个方向，可以先把“退休妈妈”和“成年儿子”两个视角的书分开来看，再挑一本双视角交替叙述的作品。本站收录的 312 本书目中，有 86 本标注了“适合与子女共读”，这些书通常每章结尾留有一个小话题，方便饭后聊十分钟。</p>
+      </section>
+
+      <!-- 02 精选内容推荐 -->
+      <section id="featured">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Section 02</span>
+            <h2>精选家庭书单</h2>
+            <p class="lead">按“适合共读”“厨房记忆”“代际对话”三类挑选，均附具体看点。</p>
+          </div>
+        </div>
+        <div class="card-grid">
+
+          <article class="book-card">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/mama-kitchen23/400/300" width="400" height="300" loading="lazy" alt="《妈妈的厨房》散文集封面">
+              <span class="type-badge">厨房记忆</span>
+            </div>
+            <div class="body">
+              <h3>《妈妈的厨房》</h3>
+              <p class="blurb">以十二道家常菜为章节，写一位退休母亲如何用一锅汤记住每个孩子回家的日子。每章附一道菜的做法与一段母子对话。</p>
+              <div class="tags"><span class="tag">共读推荐</span><span class="tag tag--teal">饮食书写</span></div>
+              <div class="meta"><span class="heat">热度 9.6</span><span>更新至 12 章</span></div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/son-return08/400/300" width="400" height="300" loading="lazy" alt="《儿子回家那天》小说封面">
+              <span class="type-badge">返乡小说</span>
+            </div>
+            <div class="body">
+              <h3>《儿子回家那天》</h3>
+              <p class="blurb">离家十一年的儿子突然带着行李回到老房子，母亲用三天时间重新认识这个已经四十岁的男人。双视角交替，适合亲子各读一半。</p>
+              <div class="tags"><span class="tag">双视角</span><span class="tag tag--teal">代际和解</span></div>
+              <div class="meta"><span class="heat">热度 9.4</span><span>已完结</span></div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/retire-mom14/400/300" width="400" height="300" loading="lazy" alt="《退休第一年》随笔封面">
+              <span class="type-badge">退休随笔</span>
+            </div>
+            <div class="body">
+              <h3>《退休第一年》</h3>
+              <p class="blurb">记录一位中学教师退休后重新安排生活的三百六十五天：学插花、独自旅行、和儿子视频时学会不催促。文字松弛，适合睡前读。</p>
+              <div class="tags"><span class="tag">生活随笔</span><span class="tag tag--teal">慢生活</span></div>
+              <div class="meta"><span class="heat">热度 9.1</span><span>更新至 9 篇</span></div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/talk-parents32/400/300" width="400" height="300" loading="lazy" alt="《和父母好好说话》读本封面">
+              <span class="type-badge">代际沟通</span>
+            </div>
+            <div class="body">
+              <h3>《和父母好好说话》</h3>
+              <p class="blurb">不是理论书，而是收录了 40 组真实家庭对话，逐句标注“这句话为什么让气氛变僵”。每节末尾给出替换说法，可直接照搬。</p>
+              <div class="tags"><span class="tag">实用读本</span><span class="tag--ghost tag">对话范例</span></div>
+              <div class="meta"><span class="heat">热度 9.3</span><span>已完结</span></div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/photo-box41/400/300" width="400" height="300" loading="lazy" alt="《旧照片里的家》图文集封面">
+              <span class="type-badge">家庭图文</span>
+            </div>
+            <div class="body">
+              <h3>《旧照片里的家》</h3>
+              <p class="blurb">一位女儿整理母亲遗物时发现的相册，配上母女两代人的旁白。适合和儿子一起翻，边看边问“这张是在哪儿拍的”。</p>
+              <div class="tags"><span class="tag">共读推荐</span><span class="tag tag--teal">图文集</span></div>
+              <div class="meta"><span class="heat">热度 8.9</span><span>已完结</span></div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/soup-story17/400/300" width="400" height="300" loading="lazy" alt="《一碗汤的距离》小说封面">
+              <span class="type-badge">家庭小说</span>
+            </div>
+            <div class="body">
+              <h3>《一碗汤的距离》</h3>
+              <p class="blurb">写一对母子住在同一城市却半年见一次，直到母亲摔伤，儿子回家照顾两周。日常细节密集，像在看邻居家的事。</p>
+              <div class="tags"><span class="tag">现实题材</span><span class="tag tag--teal">母子关系</span></div>
+              <div class="meta"><span class="heat">热度 9.0</span><span>更新至 18 章</span></div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/tea-afternoon55/400/300" width="400" height="300" loading="lazy" alt="《下午三点的茶》散文封面">
+              <span class="type-badge">慢生活</span>
+            </div>
+            <div class="body">
+              <h3>《下午三点的茶》</h3>
+              <p class="blurb">退休妈妈写给自己的散文集，主题是“一个人也要把日子过出声音”。章节短小，每篇不超过八百字，适合碎片时间。</p>
+              <div class="tags"><span class="tag">独处</span><span class="tag tag--teal">短篇散文</span></div>
+              <div class="meta"><span class="heat">热度 8.6</span><span>已完结</span></div>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/old-house29/400/300" width="400" height="300" loading="lazy" alt="《老房子的光》小说封面">
+              <span class="type-badge">返乡小说</span>
+            </div>
+            <div class="body">
+              <h3>《老房子的光》</h3>
+              <p class="blurb">儿子回乡处理老宅，母亲坚持保留院里的石榴树。围绕“拆不拆”展开的六天，把两代人对家的定义摆上桌面。</p>
+              <div class="tags"><span class="tag">共读推荐</span><span class="tag--ghost tag">家庭议题</span></div>
+              <div class="meta"><span class="heat">热度 8.8</span><span>更新至 6 章</span></div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- 03 最新更新 -->
+      <section id="latest">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Section 03</span>
+            <h2>最新更新与共读动态</h2>
+            <p class="lead">截至 2026 年 11 月 25 日的具体条目变动。</p>
+          </div>
+        </div>
+        <ul class="update-list">
+          <li><span class="when">今天 09:30</span><span class="what"><strong>《妈妈的厨房》</strong> 续章“冬笋腊肉”上线，写儿子临时回家那顿饭的备菜过程。</span><span class="badge">新章节</span></li>
+          <li><span class="when">今天 08:10</span><span class="what"><strong>《儿子回家那天》</strong> 开放免费阅读第 1—5 章，站内可直接阅读。</span><span class="badge">限时免费</span></li>
+          <li><span class="when">昨天 21:10</span><span class="what"><strong>《和父母好好说话》</strong> 新增“视频通话时别说这三句”对话范例，附替换说法。</span><span class="badge">更新</span></li>
+          <li><span class="when">昨天 18:40</span><span class="what"><strong>11 月共读会</strong> 报名开放，本期共读《一碗汤的距离》，名额 120 人。</span><span class="badge">活动</span></li>
+          <li><span class="when">11 月 23 日</span><span class="what"><strong>《退休第一年》</strong> 第 9 篇“学会不催婚”上线，评论区讨论超过 300 条。</span><span class="badge">新篇</span></li>
+          <li><span class="when">11 月 22 日</span><span class="what"><strong>《旧照片里的家》</strong> 补充 18 张高清翻拍图与拍摄地点注释。</span><span class="badge">图文补充</span></li>
+          <li><span class="when">11 月 20 日</span><span class="what"><strong>《下午三点的茶》</strong> 新增“一个人去医院”一节，读者反馈“看哭了但很平静”。</span><span class="badge">新增</span></li>
+          <li><span class="when">11 月 18 日</span><span class="what"><strong>《老房子的光》</strong> 更新第 6 章，石榴树到底保住了没有，本章给出答案。</span><span class="badge">新章节</span></li>
+          <li><span class="when">11 月 15 日</span><span class="what"><strong>本站书单</strong> 新增“适合儿子读的 12 本母亲视角小说”专题页。</span><span class="badge">专题</span></li>
+          <li><span class="when">11 月 12 日</span><span class="what"><strong>《一碗汤的距离》</strong> 连载至第 18 章，母子关于“请护工”的争执进入高潮。</span><span class="badge">更新</span></li>
+        </ul>
+      </section>
+
+      <!-- 04 分类入口 -->
+      <section id="categories">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Section 04</span>
+            <h2>按阅读方向分类</h2>
+            <p class="lead">每个分类对应社区里实际被搜索的类别词。</p>
+          </div>
+        </div>
+        <div class="cat-grid">
+          <a class="cat-item" href="#featured"><span class="name">厨房记忆散文</span><span class="count">48 本 · 最常共读</span></a>
+          <a class="cat-item" href="#featured"><span class="name">成年子女返乡小说</span><span class="count">36 本 · 双视角居多</span></a>
+          <a class="cat-item" href="#featured"><span class="name">代际沟通读本</span><span class="count">29 本 · 含对话范例</span></a>
+          <a class="cat-item" href="#featured"><span class="name">退休生活随笔</span><span class="count">52 本 · 短篇为主</span></a>
+          <a class="cat-item" href="#featured"><span class="name">母子关系小说</span><span class="count">41 本 · 现实题材</span></a>
+          <a class="cat-item" href="#featured"><span class="name">家庭图文集</span><span class="count">23 本 · 适合一起翻</span></a>
+          <a class="cat-item" href="#featured"><span class="name">独处与慢生活</span><span class="count">38 本 · 睡前适读</span></a>
+          <a class="cat-item" href="#featured"><span class="name">代际和解主题</span><span class="count">27 本 · 冲突与修复</span></a>
+        </div>
+      </section>
+
+      <!-- 05 深度解析 -->
+      <section id="deep-dive">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Section 05</span>
+            <h2>深度解析：从哪读起，怎么读进去</h2>
+          </div>
+        </div>
+        <div class="deep-dive">
+          <h3>一、三类家庭书写，差别到底在哪</h3>
+          <p>很多人把“亲情小说”“家庭随笔”“代际沟通读本”混为一谈，其实三者的阅读方式完全不同。<strong>亲情小说</strong>靠情节推进，作者会安排一个具体事件（返乡、生病、拆迁、过年）把人物推进同一空间，读者跟着事件走，情绪在故事里自然累积。<strong>家庭随笔</strong>没有主线，靠一篇篇短章串起日常，适合随时拿起放下，读的是语感和生活细节。<strong>代际沟通读本</strong>则带有工具属性，它会把对话拆开分析，告诉读者哪句话踩了对方的雷，哪句话能接住情绪。三者混读不会冲突，但如果儿子只回家待三天，先读沟通读本，往往比读小说更“当场能用”。</p>
+
+          <h3>二、判断一本家庭书写值不值得读的四个维度</h3>
+          <ul>
+            <li><strong>视角是否双向：</strong>只写母亲付出的书容易单薄，双视角或多视角的作品更接近真实家庭。看目录里有没有“儿子说”“母亲说”这类分节。</li>
+            <li><strong>细节是否可验证：</strong>好的厨房书写会写到具体的火候、具体的菜名、具体谁洗碗。泛泛写“妈妈的味道”通常留不住记忆。</li>
+            <li><strong>冲突是否被正视：</strong>家庭关系里一定有摩擦。敢于写争吵、写冷战、写“其实我也烦他”的书，通常比一味温情的书更有后劲。</li>
+            <li><strong>结尾是否留有余地：</strong>和解得太快的书像童话。真正耐读的作品，往往在最后一页人物也还没完全说开。</li>
+          </ul>
+
+          <h3>三、退休妈妈视角的作品，为什么最近变多了</h3>
+          <p>过去家庭书写大多以子女为叙述者，母亲是被观察的对象。近两年一个明显变化是：越来越多作品改用退休母亲的第一人称。这类叙述的好处是，读者能听到“我妈当年没说的话”。比如《退休第一年》里写“儿子打电话来，我第一句差点问‘吃饭了吗’，赶紧改成‘你最近忙不忙’”，一句话就把两代人都怕越界的心理写出来了。对于儿子回家日这个具体场景，读母亲视角的书有一个实际好处：它把你不在场时母亲的一整天摊开给你看，你会更容易理解她为什么总在门口等。</p>
+
+          <h3>四、共读时怎么选，才不会冷场</h3>
+          <p>共读不是一人一本各看各的。如果目标是饭后聊起来，选<strong>章末带话题</strong>的书最稳，比如《和父母好好说话》每节结尾都有“下次可以这样说”。《妈妈的厨房》则适合边做饭边聊，读到哪道菜就当天做一次。反过来，如果儿子时间紧、只想安静看一会儿，选短篇散文集更合适，不必强行交流，同在客厅各读各的，本身就是一种陪伴。记住一个原则：共读的目的是制造话题，不是完成阅读任务，读多少页不重要。</p>
+        </div>
+      </section>
+
+      <!-- 06 体验指南 -->
+      <section id="guide">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Section 06</span>
+            <h2>家庭阅读体验指南</h2>
+            <p class="lead">从挑第一本到真正聊起来的四个步骤。</p>
+          </div>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <div>
+              <h4>先定场景，再挑类型</h4>
+              <p>如果儿子只回来吃一顿饭，选短篇散文或图文书，翻几页就能聊；如果会住两三天，选一本有主线的小说，晚上可以各读几章再交换看法。场景决定了书的厚度。</p>
+            </div>
+          </div>
+          <div class="step">
+            <div>
+              <h4>用“共同记忆”做筛选条件</h4>
+              <p>看看书里写的是不是你们家也有的东西：一只旧砂锅、一张全家福、一次没去成的旅行。有共同记忆锚点的书，话题会自己冒出来，不需要硬找。</p>
+            </div>
+          </div>
+          <div class="step">
+            <div>
+              <h4>判断投入时间值不值</h4>
+              <p>翻到任意中间一页，读三段。如果三段里有一处让你想“这说的不就是我家”，就值得读下去；如果三页都在讲道理，可以放回书架。家庭书写靠细节取胜，不靠观点。</p>
+            </div>
+          </div>
+          <div class="step">
+            <div>
+              <h4>读完留一个出口</h4>
+              <p>不必当场讨论读后感。把书放在客厅茶几上，或者把某一页折角，等下次儿子回来时他自然会翻到。家庭阅读的延续，常常靠这些没说完的话。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 07 FAQ -->
+      <section id="faq" class="faq">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Section 07</span>
+            <h2>常见问答</h2>
+          </div>
+        </div>
+        <details>
+          <summary>第一次接触家庭亲情类阅读，从哪本开始比较好？</summary>
+          <p>建议从《妈妈的厨房》开始。它由独立短章组成，不要求连续阅读，每章结尾都有一道菜和一段对话，读完很容易找到话题。如果更想了解沟通方法，可以先读《和父母好好说话》的前三节。</p>
+        </details>
+        <details>
+          <summary>亲情家庭类书单一般多久更新一次？</summary>
+          <p>本站书单每周三和周六各更新一次，每次新增 6—12 本。连载中的作品按作者节奏更新，目前《妈妈的厨房》每周一更，《一碗汤的距离》每两周两更，具体时间在“最新更新”里标注。</p>
+        </details>
+        <details>
+          <summary>退休生活随笔和家庭小说有什么区别？</summary>
+          <p>退休生活随笔没有主线情节，一篇一个生活切片，读的是日常质感和作者的语气；家庭小说有完整事件和人物弧线，需要跟着情节推进。前者适合碎片时间，后者适合留出整块时间读。</p>
+        </details>
+        <details>
+          <summary>儿子视角和母亲视角的书，哪类更适合共读？</summary>
+          <p>双视角作品最适合，因为两个人各自能找到代入的位置。如果只有单一视角，建议母子互换阅读对方视角的书，再交换感受，这比读同一本更容易聊开。</p>
+        </details>
+        <details>
+          <summary>厨房记忆类散文通常怎么写，会不会重复？</summary>
+          <p>好的厨房书写会落在具体工序上：什么火候、谁洗菜、剩菜怎么处理、碗谁刷。重复感往往来自只写“味道”和“爱”而不写操作细节。挑选时可先看目录是否每章对应具体菜名。</p>
+        </details>
+        <details>
+          <summary>免费阅读的书目和完整版内容有区别吗？</summary>
+          <p>标注“免费阅读”的书目可阅读已上架的完整章节，部分连载新章会在上架后限时免费。站内不设置付费章节，所有收录书目均提供可读内容，作者更新后同步开放。</p>
+        </details>
+      </section>
+
+      <!-- 08 用户评论 -->
+      <section id="comments">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Section 08</span>
+            <h2>读者评论</h2>
+            <p class="lead">来自共读社区的真实反馈，围绕具体书目展开。</p>
+          </div>
+        </div>
+        <div class="comment-grid">
+          <div class="comment"><div class="who"><span class="avatar">李</span><span class="nick">李阿姨的茶</span></div><p class="text">《妈妈的厨房》读到冬笋那章，我儿子正好上周回来，照着书里的做法炖了一锅，他说和小时候一个味。</p><span class="ref">关于 <b>《妈妈的厨房》</b></span></div>
+          <div class="comment"><div class="who"><span class="avatar">陈</span><span class="nick">陈默不沉默</span></div><p class="text">《和父母好好说话》里“视频通话别说这三句”很实用，我试着把“你怎么又瘦了”换成“最近有好好吃饭吗”，我妈语气明显软了。</p><span class="ref">关于 <b>《和父母好好说话》</b></span></div>
+          <div class="comment"><div class="who"><span class="avatar">王</span><span class="nick">王姐退休记</span></div><p class="text">《退休第一年》写得太真实了，尤其是学插花那段。不过后半本有点拖，有几篇像在凑数。</p><span class="ref">关于 <b>《退休第一年》</b></span></div>
+          <div class="comment"><div class="who"><span class="avatar">赵</span><span class="nick">赵家小院</span></div><p class="text">《儿子回家那天》双视角安排得好，我读母亲部分，儿子读儿子部分，晚上对了一下，居然有两处理解完全相反。</p><span class="ref">关于 <b>《儿子回家那天》</b></span></div>
+          <div class="comment"><div class="who"><span class="avatar">周</span><span class="nick">周末读点书</span></div><p class="text">《一碗汤的距离》写母子争执那段很克制，没有强行和解，这点比很多同类作品好。</p><span class="ref">关于 <b>《一碗汤的距离》</b></span></div>
+          <div class="comment"><div class="who"><span class="avatar">吴</span><span class="nick">吴老师的花园</span></div><p class="text">《旧照片里的家》图片质量很高，翻拍做得很清楚。就是注释可以再多一点拍摄背景。</p><span class="ref">关于 <b>《旧照片里的家》</b></span></div>
+          <div class="comment"><div class="who"><span class="avatar">郑</span><span class="nick">郑好有空</span></div><p class="text">《下午三点的茶》适合睡前看，每篇都不长。不过内容偏个人化，想找方法论的读者可能会失望。</p><span class="ref">关于 <b>《下午三点的茶》</b></span></div>
+          <div class="comment"><div class="who"><span class="avatar">孙</span><span class="nick">孙家老二</span></div><p class="text">《老房子的光》里关于石榴树拆不拆的争论，和我家去年一模一样。看完给我妈打了个电话。</p><span class="ref">关于 <b>《老房子的光》</b></span></div>
+          <div class="comment"><div class="who"><span class="avatar">钱</span><span class="nick">钱奶奶学画</span></div><p class="text">这一季的书单比去年挑得好，厨房记忆类明显多了，不过返乡小说有点扎堆。</p><span class="ref">关于 <b>2026 家庭共读季</b></span></div>
+          <div class="comment"><div class="who"><span class="avatar">冯</span><span class="nick">冯家厨房</span></div><p class="text">希望《妈妈的厨房》能再加几道冬天菜的做法，现在更新到腊肉就停了，等得有点急。</p><span class="ref">关于 <b>《妈妈的厨房》</b></span></div>
+          <div class="comment"><div class="who"><span class="avatar">何</span><span class="nick">何同学放假</span></div><p class="text">作为儿子视角读者，《和父母好好说话》读起来像被拆穿。建议出个精简版给年轻人。</p><span class="ref">关于 <b>《和父母好好说话》</b></span></div>
+          <div class="comment"><div class="who"><span class="avatar">许</span><span class="nick">许阿姨爱种花</span></div><p class="text">退休随笔类的书都偏温和，有没有写得更锋利一点的？想看那种真的敢说家庭矛盾的。</p><span class="ref">关于 <b>退休生活随笔</b></span></div>
+          <div class="comment"><div class="who"><span class="avatar">曹</span><span class="nick">曹家小哥</span></div><p class="text">11 月共读会报名了《一碗汤的距离》，第一次参加，希望流程别太复杂。</p><span class="ref">关于 <b>11 月共读会</b></span></div>
+          <div class="comment"><div class="who"><span class="avatar">刘</span><span class="nick">刘妈妈在读</span></div><p class="text">《儿子回家那天》结尾有点仓促，感觉作者想收尾了。前面写得好，尤其母亲收拾房间那段。</p><span class="ref">关于 <b>《儿子回家那天》</b></span></div>
+          <div class="comment"><div class="who"><span class="avatar">林</span><span class="nick">林间散步</span></div><p class="text">分类里的“独处与慢生活”和“退休生活随笔”有重叠，希望整理一下。</p><span class="ref">关于 <b>分类入口</b></span></div>
+          <div class="comment"><div class="who"><span class="avatar">黄</span><span class="nick">黄家餐桌</span></div><p class="text">《妈妈的厨房》里那道腌笃鲜，我按书里写的火候试了，汤确实比平时清。</p><span class="ref">关于 <b>《妈妈的厨房》</b></span></div>
+        </div>
+      </section>
+
+      <!-- 09 相关资讯 -->
+      <section id="news">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Section 09</span>
+            <h2>相关资讯</h2>
+          </div>
+        </div>
+        <ul class="news-list">
+          <li class="news-item">
+            <h4>《妈妈的厨房》续章定档 11 月 25 日，冬令菜系列开启</h4>
+            <span class="date">2026-11-25</span>
+            <p>作者确认续章“冬笋腊肉”于今日上线，后续三章分别写腌笃鲜、羊肉萝卜和酒酿圆子，均附做法与对话。</p>
+          </li>
+          <li class="news-item">
+            <h4>11 月共读会开放报名，本期共读《一碗汤的距离》</h4>
+            <span class="date">2026-11-24</span>
+            <p>共读会采用“母子分组对读”方式，各读不同视角章节后线上交换笔记，名额 120 人，报名截至 11 月 28 日。</p>
+          </li>
+          <li class="news-item">
+            <h4>《和父母好好说话》新增视频通话专题，收录 12 组对话范例</h4>
+            <span class="date">2026-11-23</span>
+            <p>专题聚焦异地亲子沟通，把常见开场句按“容易冷场”“容易接住”分类，并给出替换说法，读者可直接使用。</p>
+          </li>
+          <li class="news-item">
+            <h4>家庭图文集《旧照片里的家》完成高清翻拍补充</h4>
+            <span class="date">2026-11-22</span>
+            <p>本次补入 18 张照片与拍摄地点注释，其中 6 张为 1980 年代家庭合影，附有拍摄时的对话记录。</p>
+          </li>
+          <li class="news-item">
+            <h4>“适合儿子读的 12 本母亲视角小说”专题上线</h4>
+            <span class="date">2026-11-15</span>
+            <p>专题从社区讨论中整理出儿子视角读者反馈最好的 12 本母亲第一人称小说，附每本的适读场景说明。</p>
+          </li>
+          <li class="news-item">
+            <h4>《退休第一年》第 9 篇“学会不催婚”引发讨论，评论超 300 条</h4>
+            <span class="date">2026-11-13</span>
+            <p>该篇写作者在儿子回家时忍住没问对象的事，评论区围绕“忍住了但难受”展开讨论，多名读者分享自己的替代问法。</p>
+          </li>
+        </ul>
+      </section>
+
+      <!-- 10 相关推荐 -->
+      <section id="reco">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Section 10</span>
+            <h2>相关推荐</h2>
+            <p class="lead">延伸阅读方向与具体条目索引。</p>
+          </div>
+        </div>
+        <div class="reco-cloud">
+          <a href="#featured">母亲第一人称小说</a>
+          <a href="#featured">返乡三天叙事</a>
+          <a href="#featured">厨房工序书写</a>
+          <a href="#featured">视频通话对话范例</a>
+          <a href="#featured">退休后时间安排</a>
+          <a href="#featured">旧物与家庭记忆</a>
+          <a href="#featured">代际冷战与修复</a>
+          <a href="#featured">短篇睡前散文</a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 右辅助栏 -->
+    <aside class="aside-col" aria-label="辅助信息">
+      <div class="aside-panel">
+        <h2>本周阅读榜</h2>
+        <ol class="rank-list">
+          <li><span class="title"><b>《妈妈的厨房》</b>厨房记忆</span><span class="heat">9.6</span></li>
+          <li><span class="title"><b>《儿子回家那天》</b>返乡小说</span><span class="heat">9.4</span></li>
+          <li><span class="title"><b>《和父母好好说话》</b>沟通读本</span><span class="heat">9.3</span></li>
+          <li><span class="title"><b>《退休第一年》</b>退休随笔</span><span class="heat">9.1</span></li>
+          <li><span class="title"><b>《一碗汤的距离》</b>家庭小说</span><span class="heat">9.0</span></li>
+          <li><span class="title"><b>《旧照片里的家》</b>家庭图文</span><span class="heat">8.9</span></li>
+        </ol>
+      </div>
+
+      <div class="aside-panel">
+        <h2>更新动态</h2>
+        <ul class="aside-timeline">
+          <li><span class="t-date">今天 09:30</span><span class="t-title">《妈妈的厨房》续章上线</span></li>
+          <li><span class="t-date">今天 08:10</span><span class="t-title">《儿子回家那天》限时免费</span></li>
+          <li><span class="t-date">昨天 21:10</span><span class="t-title">对话范例新增 12 组</span></li>
+          <li><span class="t-date">11 月 23 日</span><span class="t-title">《退休第一年》第 9 篇</span></li>
+          <li><span class="t-date">11 月 22 日</span><span class="t-title">图文集补图 18 张</span></li>
+        </ul>
+      </div>
+
+      <div class="aside-panel">
+        <h2>可信度说明</h2>
+        <p class="trust-note"><strong>书目信息</strong>由社区编辑整理，看点与适读提示来自读者的具体阅读反馈。<strong>连载状态</strong>以作者实际更新为准，站内更新日期标注到日。<strong>评论</strong>保留中性评价，未删改读者对作品的具体批评。</p>
+      </div>
+    </aside>
+
+  </div>
+
+  <!-- 页尾 -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand" style="margin-bottom:.8rem">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#fff8ef" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 5.5C10.2 3.9 7.6 3.5 5 4.2v14.3c2.6-.7 5.2-.3 7 1.3 1.8-1.6 4.4-2 7-1.3V4.2c-2.6-.7-5.2-.3-7 1.3Z"/>
+                <path d="M12 5.5v14.3"/>
+              </svg>
+            </span>
+            <span class="brand-name">儿子回家日退休妈妈免费阅读</span>
+          </div>
+          <p>专注家庭亲情主题阅读，收录厨房记忆、代际沟通、返乡小说与退休随笔，为退休妈妈与成年子女提供可共读、可讨论的书目与话题。</p>
+        </div>
+        <div class="footer-col">
+          <h3>阅读书目</h3>
+          <ul>
+            <li><a href="#featured">厨房记忆散文</a></li>
+            <li><a href="#featured">成年子女返乡小说</a></li>
+            <li><a href="#featured">代际沟通读本</a></li>
+            <li><a href="#featured">退休生活随笔</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>栏目</h3>
+          <ul>
+            <li><a href="#latest">最新更新</a></li>
+            <li><a href="#deep-dive">深度解析</a></li>
+            <li><a href="#guide">阅读指南</a></li>
+            <li><a href="#faq">常见问答</a></li>
+            <li><a href="#comments">读者评论</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>社区</h3>
+          <ul>
+            <li><a href="#news">相关资讯</a></li>
+            <li><a href="#reco">相关推荐</a></li>
+            <li><a href="#categories">分类入口</a></li>
+            <li><a href="#overview">主题概览</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 儿子回家日退休妈妈免费阅读 · 家庭共读社区</span>
+        <span>书目信息与评论由社区编辑整理，更新日期以页面标注为准。</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+                                  </html>
